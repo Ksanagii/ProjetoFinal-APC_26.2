@@ -1,0 +1,1 @@
+Jogador não pode ter um nome maior que 50 caracteres
